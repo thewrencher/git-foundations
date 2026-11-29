@@ -1,5 +1,5 @@
 # Git Foundations
-My Git learning repository - updated on main branch.
+My Git learning repository contains updates from both the main and feature branches.
 
 ## Learning Objectives
 

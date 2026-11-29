@@ -1,5 +1,5 @@
 # Git Foundations
-My first Git learning repository.
+My Git learning repository - updated on feature branch.
 
 ## Learning Objectives
 
